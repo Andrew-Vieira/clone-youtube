@@ -31,15 +31,21 @@ Acesse o protótipo original usado como referência:
 ## 🌐 Deploy Online
 
 Acesse a versão online do projeto:  
-[🔗 Clique aqui](https://seu-usuario.github.io/clone-youtube/)
+[🔗 Clique aqui](https://andrew-vieira.github.io/clone-youtube/)
 
 ---
 
 ## 🛠️ Como Rodar Localmente
 
-1. Clone este repositório:
+1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/clone-youtube.git
+git clone https://github.com/andrew-vieira/clone-youtube
+```
+2. Acesse a pasta:
+```bash
+cd clone-youtube
+```
+3. Abra o `index.html` no navegador.
 
 
 ## 🧑‍💻 Autor
